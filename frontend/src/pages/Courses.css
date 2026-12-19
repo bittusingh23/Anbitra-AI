@@ -1,0 +1,443 @@
+/* =========================================
+   ANBITRA AI - LEARNING WORKSPACE
+   ========================================= */
+
+.anbitra-workspace {
+    --ws-bg: #ffffff;
+    --ws-text: #1e293b;
+    --ws-muted: #64748b;
+    --ws-border: #e2e8f0;
+    --ws-soft: #f8fafc;
+    --ws-active: #eef2ff;
+    --ws-accent: #4f46e5;
+
+    color: var(--ws-text);
+    min-width: 0;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+
+/* Back Button */
+
+.workspace-back {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--ws-muted);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    cursor: pointer;
+}
+
+.workspace-back:hover {
+    color: var(--ws-accent);
+}
+
+.workspace-back:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* Workspace Layout */
+
+.workspace-grid {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+
+/* Learning Path Sidebar */
+
+.workspace-sidebar {
+    background: var(--ws-bg);
+    border: 1px solid var(--ws-border);
+    border-radius: 18px;
+    padding: 22px;
+    position: sticky;
+    top: 24px;
+    min-width: 0;
+}
+
+.workspace-course-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    background: #eef2ff;
+    color: #4f46e5;
+    border-radius: 16px;
+    margin-bottom: 18px;
+}
+
+.workspace-sidebar h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.workspace-sidebar h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.workspace-muted {
+    color: var(--ws-muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+
+/* Course Progress */
+
+.workspace-progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 24px 0 10px;
+}
+
+.workspace-progress {
+    height: 7px;
+    border-radius: 20px;
+    background: var(--ws-border);
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.workspace-progress > div {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #8b5cf6
+    );
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.workspace-divider {
+    border-top: 1px solid var(--ws-border);
+    margin: 22px 0;
+}
+
+
+/* Lesson Navigation */
+
+.workspace-lesson-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 430px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+
+.workspace-lesson {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    text-align: left;
+    font-size: 13px;
+    color: var(--ws-muted);
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.workspace-lesson span {
+    flex: 1;
+}
+
+.workspace-lesson svg {
+    flex-shrink: 0;
+}
+
+.workspace-lesson:hover:not(:disabled),
+.workspace-lesson.active {
+    background: var(--ws-active);
+    color: var(--ws-accent);
+}
+
+.workspace-lesson.active {
+    font-weight: 600;
+}
+
+.workspace-lesson:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+/* Main Learning Area */
+
+.workspace-main {
+    min-width: 0;
+    background: var(--ws-bg);
+    border: 1px solid var(--ws-border);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+/* Anbitra Signature Header */
+
+.workspace-hero {
+    background: linear-gradient(
+        120deg,
+        #1e1b4b,
+        #4338ca,
+        #6d28d9
+    );
+    color: white;
+    padding: 36px;
+}
+
+.workspace-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #c7d2fe;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.workspace-hero h1 {
+    color: #ffffff;
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 750;
+    margin: 20px 0 10px;
+}
+
+.workspace-hero p {
+    color: #e0e7ff;
+    font-size: 14px;
+}
+
+.workspace-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.workspace-meta span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+
+/* AI Lesson Content */
+
+.workspace-content {
+    padding: 32px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.workspace-content .anbitra-content > :first-child {
+    margin-top: 0;
+}
+
+
+/* AI Loading Animation */
+
+.workspace-loading {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    color: var(--ws-accent);
+    text-align: center;
+}
+
+.workspace-loading h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.workspace-loading p {
+    color: var(--ws-muted);
+    font-size: 14px;
+}
+
+
+/* Bottom Navigation */
+
+.workspace-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 22px;
+    border-top: 1px solid var(--ws-border);
+}
+
+.workspace-footer button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.workspace-primary {
+    background: #4f46e5;
+    color: white;
+}
+
+.workspace-primary:hover:not(:disabled) {
+    background: #4338ca;
+}
+
+.workspace-secondary {
+    background: var(--ws-soft);
+    border: 1px solid var(--ws-border);
+    color: var(--ws-text);
+}
+
+.workspace-secondary:hover:not(:disabled) {
+    background: var(--ws-active);
+}
+
+.workspace-complete {
+    background: #ecfdf5;
+    color: #047857;
+}
+
+.workspace-complete:hover:not(:disabled) {
+    background: #d1fae5;
+}
+
+.workspace-footer button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+/* Keyboard Accessibility */
+
+.anbitra-workspace button:focus-visible {
+    outline: 2px solid var(--ws-accent);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   DARK MODE
+   ========================================= */
+
+.dark .anbitra-workspace {
+    --ws-bg: #111827;
+    --ws-text: #f1f5f9;
+    --ws-muted: #94a3b8;
+    --ws-border: #334155;
+    --ws-soft: #1e293b;
+    --ws-active: #312e81;
+    --ws-accent: #a5b4fc;
+}
+
+.dark .workspace-course-icon {
+    background: #312e81;
+    color: #c7d2fe;
+}
+
+.dark .workspace-complete {
+    background: #064e3b;
+    color: #a7f3d0;
+}
+
+.dark .workspace-complete:hover:not(:disabled) {
+    background: #065f46;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1100px) {
+
+    .workspace-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .workspace-sidebar {
+        position: static;
+    }
+
+    .workspace-lesson-list {
+        max-height: 180px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 640px) {
+
+    .workspace-grid {
+        gap: 16px;
+    }
+
+    .workspace-sidebar {
+        padding: 18px;
+    }
+
+    .workspace-hero {
+        padding: 24px;
+    }
+
+    .workspace-brand {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .workspace-content {
+        padding: 18px;
+    }
+
+    .workspace-footer {
+        padding: 16px;
+    }
+
+    .workspace-footer button {
+        flex: 1;
+    }
+
+}
+
+
+/* Reduced Motion Support */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .anbitra-workspace * {
+        transition: none !important;
+    }
+
+}

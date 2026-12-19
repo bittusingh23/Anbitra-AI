@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+/* Global Theme */
+
+html.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+.dark body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+
+/* Background Colors */
+
+.dark .bg-white {
+  background-color: #1e293b;
+}
+
+.dark .bg-gray-50,
+.dark .bg-slate-50 {
+  background-color: #0f172a;
+}
+
+.dark .bg-gray-100,
+.dark .bg-slate-100 {
+  background-color: #334155;
+}
+
+.dark .bg-gray-200 {
+  background-color: #475569;
+}
+
+
+/* Text Colors */
+
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-black {
+  color: #f1f5f9;
+}
+
+.dark .text-gray-700 {
+  color: #e2e8f0;
+}
+
+.dark .text-gray-600 {
+  color: #cbd5e1;
+}
+
+.dark .text-gray-500 {
+  color: #94a3b8;
+}
+
+.dark .text-gray-400 {
+  color: #94a3b8;
+}
+
+
+/* Borders */
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-slate-200 {
+  border-color: #334155;
+}
+
+
+/* Indigo Colors */
+
+.dark .bg-indigo-50 {
+  background-color: #312e81;
+}
+
+.dark .bg-indigo-100 {
+  background-color: #3730a3;
+}
+
+.dark .text-indigo-600,
+.dark .text-indigo-700 {
+  color: #a5b4fc;
+}
+
+.dark .border-indigo-100,
+.dark .border-indigo-200 {
+  border-color: #4338ca;
+}
+
+
+/* Green Colors */
+
+.dark .bg-green-50,
+.dark .bg-green-100 {
+  background-color: #14532d;
+}
+
+.dark .text-green-600,
+.dark .text-green-800 {
+  color: #86efac;
+}
+
+.dark .border-green-100 {
+  border-color: #166534;
+}
+
+
+/* Blue Colors */
+
+.dark .bg-blue-50,
+.dark .bg-blue-100 {
+  background-color: #1e3a8a;
+}
+
+.dark .text-blue-600 {
+  color: #93c5fd;
+}
+
+
+/* Orange Colors */
+
+.dark .bg-orange-50,
+.dark .bg-orange-100 {
+  background-color: #431407;
+}
+
+.dark .text-orange-600,
+.dark .text-orange-800 {
+  color: #fdba74;
+}
+
+.dark .border-orange-100 {
+  border-color: #9a3412;
+}
+
+
+/* Warning Colors */
+
+.dark .bg-amber-50,
+.dark .bg-amber-100 {
+  background-color: #451a03;
+}
+
+.dark .text-amber-600,
+.dark .text-amber-800 {
+  color: #fcd34d;
+}
+
+.dark .border-amber-200 {
+  border-color: #92400e;
+}
+
+
+/* Red Colors */
+
+.dark .bg-red-50,
+.dark .bg-red-100 {
+  background-color: #450a0a;
+}
+
+.dark .text-red-600 {
+  color: #fca5a5;
+}
+
+.dark .border-red-200 {
+  border-color: #991b1b;
+}
+
+
+/* Form Elements */
+
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border-color: #475569;
+}
+
+.dark input:disabled,
+.dark textarea:disabled,
+.dark select:disabled {
+  background-color: #0f172a;
+  color: #94a3b8;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* Hover Effects */
+
+.dark .hover\:bg-gray-50:hover,
+.dark .hover\:bg-gray-100:hover {
+  background-color: #334155;
+}
+
+.dark .hover\:bg-indigo-50:hover {
+  background-color: #312e81;
+}
+
+.dark .hover\:bg-red-50:hover {
+  background-color: #450a0a;
+}
+
+
+/* Markdown Code Blocks */
+
+.dark pre {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+
+/* Recharts */
+
+.dark .recharts-cartesian-axis-tick-value {
+  fill: #94a3b8;
+}
+
+.dark .recharts-cartesian-grid line {
+  stroke: #334155;
+}
+
+.dark .recharts-default-tooltip {
+  background-color: #1e293b !important;
+  border-color: #475569 !important;
+}
+
+.dark .recharts-tooltip-label {
+  color: #f1f5f9;
+}
+
+.dark .recharts-legend-item-text {
+  color: #cbd5e1 !important;
+}
+
+
+/* Scrollbar */
+
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 10px;
+}

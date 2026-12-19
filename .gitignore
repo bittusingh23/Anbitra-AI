@@ -1,0 +1,42 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+**/.venv/
+**/.venv_old/
+**/venv/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Frontend dependencies and builds
+**/node_modules/
+**/dist/
+**/.vite/
+
+# Backend storage and databases
+backend/storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+
+# Operating system files
+.DS_Store
+Thumbs.db
